@@ -8,3 +8,5 @@ Scraped 2026-12-29 from https://kb.givenergy.cloud (PHPKB site, now defunct upst
 - `installation-guides/` — 16 KB articles (text guides + PDFs) plus 3 manuals from GivEnergy marketing packs (All in One, Gen 3 Hybrid 2023, Gen 3 Bonding Kit)
 
 Marketing packs and warranty documentation were deliberately excluded.
+
+- `resource-hub/` — 24 guides scraped 2026-12-29 from givenergy.com/resource-hub/installer-guides (pages 1-2), sorted into topics: aio (9), metering (7), portal (3), eps (2), gateway (1), installer-training (1), customer-guides (1); includes the ConnectEPS guide June 2025 PDF.
